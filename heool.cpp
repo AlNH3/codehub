@@ -16,6 +16,8 @@ int main()
 	else
 		cout<<"PleaseGoToDieOneDie";
 		
+	cout<<"111"<<endl;
+
 	return 0;
 }
 		
