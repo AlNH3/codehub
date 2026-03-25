@@ -4,12 +4,122 @@
 using namespace std;
 int main()
 {
-	int a,b,c;
-	double s;
-	cin>>a>>b>>c;
-	
-	if (sqrt(a*a+b*b)>c)
-	cout<<right;
+	int n,t;
+	double c;
+	cin>>n;
+
+	if(n<0||n>10000)
+		cout<<"Get out!!"<<endl;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
