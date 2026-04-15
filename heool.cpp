@@ -4,12 +4,12 @@
 using namespace std;
 int main()
 {
-	int n,ero;
+	int n,ero=0;
 	cin>>n;
 	bool unpussy=false;
 	for(int i=2;i<n;i++){
 		if(n%i==0){
-			cout<<i<<endl;
+			ero=ero+i;
 			unpussy=true;
 		}
 	
@@ -17,9 +17,10 @@ int main()
 	}
 
 	if(unpussy){
+		cout<<ero<<endl;
 	}
 	else
-	cout<<"prime"<<endl;
+	cout<<"XD"<<endl;
 	
 	
 
