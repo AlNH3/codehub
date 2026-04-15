@@ -1,27 +1,35 @@
 #include<iostream>
 #include<cmath>
-#include<iomanip>//
+#include<iomanip>
 using namespace std;
 int main()
 {
-	long long int n,sum;
-	sum=1;
+	int n,ero;
 	cin>>n;
-	if(n==0){
+	bool unpussy=false;
+	for(int i=2;i<n;i++){
+		if(n%i==0){
+			cout<<i<<endl;
+			unpussy=true;
+		}
 	
-	cout<<1<<endl;
-}
-	else{
-	for(int i=1;i<=n;i++){
-		sum=sum*i;
-	
-	}
-		cout<<sum<<endl;
 		
+	}
+
+	if(unpussy){
+	}
+	else
+	cout<<"prime"<<endl;
 	
-}
 	
+
+
+
+
+
+
 
 	return 0;
 }
 		
+
