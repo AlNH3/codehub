@@ -1,23 +1,18 @@
 #include<iostream>
 using namespace std;
 int main()
-{	long long int n,i,a,b,c,t;
-	cin>>n;
-	b=1;
-	a=0;
-	cout<<"0 ";
-	if(n>1)
-	cout<<"1 ";
-	for(i=2;i<=n;i++){
-		c=a+b;
-		cout<<c<<" ";
-		t=c;
-		a=b;
-		b=c;
-		
+{	long long int x,i,a,b,c,t;
+	cin>>x;
+	if(x%2==0)
+	cout<<"This is a Xmas tree."<<endl;
+	else
+	{
+		for(i=1;i<=n;i++)
+		{
+			for(a=(x-1)/2)
+			cout<<" ";
+		}
 	}
 	
 	return 0;
 }
-		
-
