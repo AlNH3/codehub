@@ -1,18 +1,18 @@
 #include<iostream>
 using namespace std;
 int main()
-{	long long int x,i,a,b,c,t;
+{	long long int x,i,a,b,c,t=0;
 	cin>>x;
-	if(x%2==0)
-	cout<<"This is a Xmas tree."<<endl;
-	else
+	for(i=x;i>=1;i--)
 	{
-		for(i=1;i<=n;i++)
+		for(a=i;a>=1;a--)
 		{
-			for(a=(x-1)/2)
-			cout<<" ";
+			t=t+a;
 		}
+		cout<<"Sigma("<<i<<")="<<t<<endl;
+		t=0;
 	}
-	
+		
 	return 0;
 }
+
